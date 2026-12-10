@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="MHKoch, matheushkoch@gmail.com">
+    <title>Ticket list</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="panel">
+        <h1>Ticket list</h1>
+
+        <div class="controls">
+            <label>
+                Items per page
+                <select id="pageSize">
+                    <option value="10">10</option>
+                    <option value="25" selected>25</option>
+                    <option value="50">50</option>
+                    <option value="100">100</option>
+                </select>
+            </label>
+            <label>
+                Search
+                <input type="search" id="search" placeholder="Customer, number, issue...">
+            </label>
+        </div>
+
+        <div id="message" class="message" role="alert" hidden></div>
+
+        <div class="table-scroll">
+            <table>
+                <thead><tr id="tableHead"></tr></thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+        </div>
+
+        <footer class="footer">
+            <div id="summary" aria-live="polite"></div>
+            <nav id="pagination" class="pagination" aria-label="Pagination"></nav>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
